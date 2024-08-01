@@ -74,8 +74,8 @@ const SideMenu = () => {
     }
   }
   function downloadResume() {
-    const resumeUrl = "/aman_resume.pdf";
-    const resumeFilename = "aman_resume.pdf";
+    const resumeUrl = "/AmanNegiResume2024.pdf";
+    const resumeFilename = "AmanNegiResume2024.pdf";
     const link = document.createElement("a");
     link.href = resumeUrl;
     link.download = resumeFilename;
